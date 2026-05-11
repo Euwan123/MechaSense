@@ -11,7 +11,7 @@ Expo SDK 54 app for on-device engine audio analysis (FFT, MFCC, heuristics). Use
 ## Clone and run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/MechaSense.git
+git clone https://github.com/<your-username>/MechaSense.git
 cd MechaSense
 npm install
 npm start
